@@ -8,7 +8,7 @@ El UserID es: **W96700A**
 
 2.- Elegir la opción de Change The Current Password
 
-![Screenshot from 2023-06-28 10-54-45](https://github.com/jcmor/gbr-technologies/assets/100619907/fd687b7a-3a8b-4571-b046-d770257cae61)
+![Screenshot from 2023-06-28 11-17-55](https://github.com/jcmor/gbr-technologies/assets/100619907/c7e630f7-c092-4dfe-9820-0dc1ca6dff60)
 
 3.- Llena el login con las credenciales (usuario & contraseña) actuales
 
