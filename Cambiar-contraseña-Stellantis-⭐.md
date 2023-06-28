@@ -35,3 +35,5 @@ Ejemplo de contraseñas:
 *Este punto es imporante y se recomienda paciencia (ya lo dijo guns & rouses)
 
 7.- **Voilá !**
+
+`powered by: jcmorales`
