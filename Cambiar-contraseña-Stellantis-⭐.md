@@ -29,6 +29,7 @@ Ejemplo de contraseñas:
 * Moparevts202307&
 
 6.- Darle **SUBMIT** y esperar unos minutos para que el cambio surja efecto.
+
 *Este punto es imporante y se recomienda paciencia (ya lo dijo guns & rouses)
 
 7.- **Voilá !**
