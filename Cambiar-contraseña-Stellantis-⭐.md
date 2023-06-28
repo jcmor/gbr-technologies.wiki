@@ -2,9 +2,11 @@
 
 El UserID es: **W96700A**
 
-1.- Ir a la siguiente url:
+1.- Ir a la siguiente url e ingresar con el UserID:
 
 [cambiar contraseña](https://useraccount.fcagroup.com/password-manager)
+
+![Screenshot from 2023-06-28 11-29-22](https://github.com/jcmor/gbr-technologies/assets/100619907/6c86284a-23f0-42b9-8e3c-14c7216720ee)
 
 2.- Elegir la opción de Change The Current Password
 
