@@ -1,6 +1,6 @@
 * nombre del método en el controlador: Debe iniciar con un verbo HTTP
 * nombre del método y de la ruta: Debe usarse lowerCamelCase
-* nombre del método después del verbon HTTP: Debe ser igual al nombre de la ruta después del resource
+* nombre del método después del verbo HTTP: Debe ser igual al nombre de la ruta después del resource
 * para consumir la ruta: Debe hacerse en mínusculas y separar con guión medio.
 
 Ejemplo:
