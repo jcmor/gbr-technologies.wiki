@@ -9,7 +9,7 @@ use Carbon\Carbon;
 class SimpleReportCommand extends Command {
     protected $name = 'report:simple_report';
     protected $description = 'Creates simple DrivingStatisticsReport for large accounts.';
-# https://gbrgdl-my.sharepoint.com/:x:/r/personal/chrystian_arias_gbr-tech_com/_layouts/15/Doc.aspx?sourcedoc=%7B6DF9DA56-8B36-49B7-A492-2DD150E3A57C%7D&file=PlanDeRevision.xlsx&action=default&mobileredirect=true&wdsle=0
+# https://gbrgdl-my.sharepoint.com/:x:/g/personal/chrystian_arias_gbr-tech_com/EVba-W02i7dJpJIt0VDjpXwBRd0zfXXDD7Etxcb194U62w?e=BSmqPr
 
     protected static $COLUMNS = [
         'DrivingStatistics' => [
